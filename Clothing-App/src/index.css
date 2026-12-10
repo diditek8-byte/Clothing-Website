@@ -1,0 +1,62 @@
+body{ 
+  overflow-x: hidden;
+}
+header h1 {
+  text-align: center;
+}
+
+nav li {
+  display: inline;
+  margin: 40px;
+  color: black;
+  font-size: 18px;
+  position: relative;
+  left: 30%;
+}
+
+nav li a {
+  text-decoration: none;
+  color: white;
+  font-weight: 600;
+}
+
+nav {
+  background-color: black;
+}
+
+.right-side {
+  display: inline;
+  background-color: rgb(104, 126, 104);
+  width: 755px;
+  height: 690px;
+  position: absolute;
+}
+
+.right-side h2 {
+  font-size: 30px;
+  text-transform: uppercase;
+  position: absolute;
+  top: 40%;
+  left: 30%;
+}
+
+.right-side p {
+  font-size: 20px;
+  font-weight: 50;
+  position: absolute;
+  top: 48%;
+  left: 17.5%;
+  text-align: center;
+}
+
+.right-side button {
+  width: 130px;
+  height: 35px;
+  border-radius: 5px;
+  font-size: 16px;
+  position: absolute;
+  top: 64%;
+  left:44%;
+}
+
+
