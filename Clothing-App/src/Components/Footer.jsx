@@ -1,6 +1,8 @@
 function Footer(){
     return(
-        <p>&copy;{new Date().getFullYear()} Royal Threats Athletics</p>
+        <div className='footer'>
+          <p>&copy;{new Date().getFullYear()} Royal Threats Athletics</p>
+        </div>
     );
 }
 
