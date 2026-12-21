@@ -1,4 +1,5 @@
 import duo from '../assets/images/duo.jpg'
+import { Link } from 'react-router-dom'
 
 function ShopNow() {
     return(
@@ -11,7 +12,7 @@ function ShopNow() {
             <p>Lorem ipsum dolor sit amet consectetur, adipisicing elit.Temporibus <br></br>necessitatibus laborum tenetur nulla similique optio.<br></br> Vel, distinctio reiciendis! Esse unde, ducimus expedita nesciunt quidem <br></br>veritatis cum deleniti voluptatibus itaque rerum?
             <br></br>Expedita quibusdam nulla non? 
             Amet </p>
-            <button>Shop Now</button>
+            <Link to="/shop"><button>Shop Now</button></Link>
           </div>
         </div>
     );

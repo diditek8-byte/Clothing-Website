@@ -4,22 +4,28 @@ import './index.css'
 import App from './App'
 import About from './Pages/About.jsx'
 import Shop from './Pages/Shop.jsx'
-import Shoes from './Pages/Shoes.jsx'
-import Women from './Pages/Women.jsx'
-import Men from './Pages/Men.jsx'
+import ShopCategory from './Pages/ShopCategory.jsx'
 import { createBrowserRouter, RouterProvider } from 'react-router-dom'
+import ShopContextProvider from './Context/ShopContext.jsx'
+import Product from './Pages/Product.jsx'
 
 const router = createBrowserRouter([
   {path: "/", element:<App />},
   {path: "/about", element:<About />},
   {path: "/shop", element: <Shop />},
-  {path: "/shoes", element: <Shoes />},
-  {path: "/women", element: <Women />},
-  {path: "/men", element: <Men />},
+  {path: "/shoes", element: <ShopCategory heading="Shoe Shop" category="shoes" />},
+  {path: "/women", element: <ShopCategory heading="Women Shop" category="woman" />},
+  {path: "/men", element: <ShopCategory heading="Men Shop" category="men" />},
+  {path: "/product", element: <Product />},
+  {path: "/product/:productId", element: <Product />},
 ])
 
 createRoot(document.getElementById('root')).render(
   <StrictMode>
-    <RouterProvider router={router} />
+    <ShopContextProvider>
+      <RouterProvider router={router}>
+        <App />
+      </RouterProvider>
+    </ShopContextProvider>
   </StrictMode>,
 )

@@ -21,7 +21,7 @@ nav li {
 }
 
 
-nav li a {
+nav li {
   text-decoration: none;
   color: white;
   font-weight: 600;
@@ -31,7 +31,7 @@ nav li a {
   text-transform: uppercase;
 }
 
-nav li a:hover{
+nav li:hover{
   border-bottom: 2px solid white;
   animation-timing-function: ease-in;
   animation-duration: 3s;
@@ -283,43 +283,109 @@ nav img {
 .about-column img {
   border-radius: 10px;
 }
+
 .shop h1 {
   margin-top: 10%;
   font-size: 40px;
   text-align: center;
 }
 
-.shoes h1 {
-  margin-top: 8%;
-  font-size: 40px;
-  text-align: center;
-}
 
-.women h1 {
-  margin-top: 10%;
-  font-size: 40px;
-  text-align: center;
-}
-
-.men h1 {
-  margin-top: 10%;
-  font-size: 40px;
-  text-align: center;
-}
-
-.shoes-column {
+.shop-column {
   display: grid;
   grid-template-columns: repeat(4, 1fr);
   width: 50%;
-  margin-left: 10%;
-  margin-top: 3%;
-  
+  margin-left: 11%;
+  margin-top: 4%;
   gap: 20px;
 }
 
-.shoes-column img {
-  background-color: grey;
-  border-radius: 10px;
-  box-shadow: .5px .5px 1px 1px grey;
+.item:hover {
+  transform: scale(1.02);
+  transition: 0.6s;
 }
 
+.shop-column img {
+  background-color: grey;
+  border-radius: 10px;
+  box-shadow: .26px .5px 1px 1px grey;
+}
+
+.item-content h4 {
+  margin-left: 5px;
+}
+
+.item-content p {
+  font-weight: 600;
+  margin-top: -10px;
+  margin-left: 5px;
+}
+
+.shop-footer {
+  margin-top: 7%;
+}
+
+.shop-category h1 {
+  margin-top: 7%;
+  text-align: center;
+  font-size: 40px;
+  text-transform: uppercase;
+}
+
+.shop-all-title {
+  font-size: 40px;
+  margin-top: 7%;
+  text-align: center;
+  text-transform: uppercase;
+}
+
+.product-side-img img {
+  width: 100px;
+  border: 2px solid rgb(70, 70, 70);
+  border-radius: 8px;
+}
+
+.product-img img {
+  width: 700px;
+}
+
+.product-display-img {
+  display: flex;
+  gap: 5px;
+  margin-top: 10%;
+}
+
+.product-left {
+  position: absolute;
+  top: 20%;
+  left: 60%;
+}
+
+.product-content p {
+  font-size: 20px;
+  font-weight: 500;
+}
+
+.short-description {
+  width:500px;
+  margin: 40px 0 40px 0;
+}
+
+.size {
+  display: flex;
+  margin: 30px 0px;
+  gap: 20px
+}
+
+.size div {
+  border: 1px solid #ebebeb;
+  border-radius: 3px;
+  padding: 18px 24px;
+  cursor: pointer
+}
+
+.size div:hover {
+  background-color: black;
+  color: white;
+  transition: 0.6s;
+}
