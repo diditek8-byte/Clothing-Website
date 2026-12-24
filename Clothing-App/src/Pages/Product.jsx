@@ -6,8 +6,9 @@ import Breadcrumbs from '../Components/Breadcrumbs.jsx'
 
 function Product(){
     const {all_products} = useContext(ShopContext);
+    const {new_collection} = useContext(ShopContext);
     const {productId} = useParams();
-    const product = all_products.find((e) => e.id === Number(productId));
+    const product = all_products.find((e) => e.id === Number(productId)) || new_collection.find((e)=> e.id === Number(productId))
 
     return(
         <div>

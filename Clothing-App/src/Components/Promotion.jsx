@@ -4,7 +4,7 @@ import { Link } from 'react-router-dom'
 
 function Promotion(){
     return(
-        <div>
+        <div className='promotion'>
             <div className="image-switch">
               <img src={girl} height={730} width={710} />
               <img src={guy} height={730} width={710} />

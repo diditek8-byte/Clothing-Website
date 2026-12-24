@@ -10,6 +10,9 @@ function ShopCategory(props) {
         <div className='shop-category'>
             <Navbar />
             <h1>{props.heading}</h1>
+            <div>
+                {props.carousel}
+            </div>
             <div className='shop-column'>
             {all_products.map((item, i)=> {
                 if(props.category===item.category) {
@@ -19,7 +22,7 @@ function ShopCategory(props) {
                 }
             })}
             </div>
-            <div className='shop-footer'>
+            <div className='shop-category-footer'>
             <Footer />
             </div>
         </div>

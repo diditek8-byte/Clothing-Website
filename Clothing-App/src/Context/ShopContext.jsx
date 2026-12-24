@@ -1,11 +1,12 @@
 import React, { createContext }  from 'react';
 import all_products from '../assets/images/all_products';
+import new_collection from '../assets/images/new_collection';
 
 export const ShopContext = createContext(null);
 
 function ShopContextProvider(props){
 
-    const contextValue = {all_products};
+    const contextValue = {all_products, new_collection};
 
     return(
         <ShopContext.Provider value={contextValue}>
