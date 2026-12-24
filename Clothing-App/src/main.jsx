@@ -20,7 +20,11 @@ const router = createBrowserRouter([
   {path: "/product", element: <Product />},
   {path: "/product/:productId", element: <Product />},
   {path: "/contact", element: <Contact />},
-])
+],
+{
+    basename: '/Clothing-Website',
+}
+)
 
 createRoot(document.getElementById('root')).render(
   <StrictMode>
