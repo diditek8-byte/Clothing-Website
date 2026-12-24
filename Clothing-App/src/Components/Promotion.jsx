@@ -1,5 +1,6 @@
 import girl from '../assets/images/girl.jpg'
 import guy from '../assets/images/guy.jpg'
+import { Link } from 'react-router-dom'
 
 function Promotion(){
     return(
@@ -11,9 +12,11 @@ function Promotion(){
             <div className='right-side'>
                 <h2>Lorem ipsum dolor </h2>
                 <p>Lorem ipsum dolor sit amet consectetur<br></br> adipisicing elit. Ad sint provident sunt amet nulla quod molestias!</p>
-                <button >
+                <Link to="/contact">
+                  <button >
                     Contact us
-                </button>
+                  </button>
+                </Link>
             </div>
         </div>
     );

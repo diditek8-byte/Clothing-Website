@@ -8,6 +8,7 @@ import ShopCategory from './Pages/ShopCategory.jsx'
 import { createBrowserRouter, RouterProvider } from 'react-router-dom'
 import ShopContextProvider from './Context/ShopContext.jsx'
 import Product from './Pages/Product.jsx'
+import Contact from './Pages/Contact.jsx'
 
 const router = createBrowserRouter([
   {path: "/", element:<App />},
@@ -18,6 +19,7 @@ const router = createBrowserRouter([
   {path: "/men", element: <ShopCategory heading="Men Shop" category="men" />},
   {path: "/product", element: <Product />},
   {path: "/product/:productId", element: <Product />},
+  {path: "/contact", element: <Contact />},
 ])
 
 createRoot(document.getElementById('root')).render(
