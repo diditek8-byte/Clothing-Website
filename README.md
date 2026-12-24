@@ -1,8 +1,8 @@
-## Royal Threats Athletics Front-end Website
+# Royal Threats Athletics Front-end Website
 
 A Clothing E-commerce website made for selling gym attire.
 
-# Features
+## Features
 - Navbar
 - Promotion Banner
 - Homepage
@@ -12,7 +12,7 @@ A Clothing E-commerce website made for selling gym attire.
 - Shop with categorization
 - Responsiveness
 
-# Tech Stack
+## Tech Stack
 - React
 - CSS3
 - HTML5
@@ -21,5 +21,5 @@ A Clothing E-commerce website made for selling gym attire.
 - Font-Awesome
 - Github Pages
 
-# How it works
+## How it works
 Copy and paste this URL (https://diditek8-byte.github.io/Clothing-Website/) into your browser
